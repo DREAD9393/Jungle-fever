@@ -1,0 +1,16 @@
+{
+  "id": "world_008",
+  "name": "MICHAELYN — Starter Project",
+  "author": "Teacher starter for MICHAELYN",
+  "description": "Reference student home for the class multiverse.",
+  "iconColor": "purple",
+  "position": {
+    "x": 512,
+    "y": 128
+  },
+  "width": 32,
+  "height": 32,
+  "locked": false,
+  "platformerLevelId": "world_008_platformer",
+  "rewardId": "key_world_008"
+}
