@@ -91,7 +91,7 @@ registerStudentPack({
     world_008NpcIntro: {
       speaker: "Guide",
       lines: [
-        "Welcome to the world_008 home.",
+        "Hello! Welcome to the world_008 home.",
         "Each student will build a space like this.",
         "Press E on the purple portal to play the world_008 platformer.",
         "Collect the key, jump over the red hazard, and pass the lab door.",
