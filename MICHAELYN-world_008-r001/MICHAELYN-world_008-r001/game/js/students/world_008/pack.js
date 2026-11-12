@@ -89,7 +89,7 @@ registerStudentPack({
   // Your NPC's dialogueKey above must match a key in here.
   dialogue: {
     world_008NpcIntro: {
-      speaker: "Guide",
+      speaker: "Home Guide",
       lines: [
         "Hello! Welcome to the world_008 home.",
         "Each student will build a space like this.",
