@@ -89,13 +89,14 @@ registerStudentPack({
   // Your NPC's dialogueKey above must match a key in here.
   dialogue: {
     world_008NpcIntro: {
-      speaker: "Home Guide",
+      speaker: "your bestFriend",
       lines: [ 
         "Hello! Welcome to the world_008 home.see you soon!",
         "Each student will build a space like this.",
         "Press E on the purple portal to play the world_008 platformer.",
         "Collect the key, jump over the red hazard, and pass the lab door.",
-        "R restarts the attempt. A hazard resets your key; Esc returns home."
+        "R restarts the attempt. A hazard resets your key; Esc returns home.",
+        "good luck my friend and may your journey be safe."
       ]
     }
   },
