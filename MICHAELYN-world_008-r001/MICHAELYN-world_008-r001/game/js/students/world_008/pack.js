@@ -51,8 +51,8 @@ registerStudentPack({
         id: "world_008_portal",
         name: "Platformer Portal",
         platformerLevelId: "world_008_platformer",
-        tileX: 14,
-        tileY: 4,
+        tileX: 8,
+        tileY: 6,
         width: 48,
         height: 48
       },
