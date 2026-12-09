@@ -35,7 +35,6 @@ registerStudentPack({
     width: 20,
     height: 12,
     spawnTile: { x: 5, y: 8 },
-    interactables: [
       {
         type: "npc",
         id: "world_008_npc",
@@ -96,7 +95,7 @@ registerStudentPack({
         "Press E on the purple portal to play the world_008 platformer.",
         "Collect the key, jump over the red hazard, and pass the lab door.",
         "R restarts the attempt. A hazard resets your key; Esc returns home.",
-        "good luck my friend and may your journey be safe."
+        "good luck my friend and may your journey be safe. "
       ]
     }
   },
@@ -128,7 +127,7 @@ registerStudentPack({
       { x: 200, y: 480, width: 120, height: 24 },
       { x: 400, y: 420, width: 100, height: 24 },
       { x: 600, y: 360, width: 120, height: 24 },
-      { x: 300, y: 300, width: 80, height: 24 }
+      { x: 300, y: 320, width: 80, height: 24 }
     ],
     hazards: [
       { x: 500, y: 536, width: 64, height: 24 }
